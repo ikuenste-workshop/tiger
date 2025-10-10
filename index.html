@@ -1,1 +1,158 @@
-HALLO TIGER
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooler Onepager</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+    <link href="./index.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand" href="#">🌈 WebSite</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home 🏠</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">Über mich 😎</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Kontakt ✉️</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Home Section -->
+<section id="home">
+    <div class="container">
+        <h1>Willkommen!</h1>
+        <img class="welcome-image"src="./images/Willkommen-Bild.png">
+        <h2 class="lead">„Ich bau mir das Internet, wie’s mir gefällt.“ </h2>
+        <p>Hier kannst vieles über mich erfahren. Komm ich zeig dir mich und meine Welt!</p>
+        <a href="#about" class="btn btn-primary btn-custom">Direkt zu mir!</a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-5">
+  <div class="container">
+    <h1>Das Mag ich gerne!</h1>
+
+    <!-- Text links, Bild rechts  -->
+    <div class="row align-items-center my-5">
+      <div class="col-md-6">
+        <img src="./images/Bild1.png" class="img-fluid rounded" alt="Bild 2">
+      </div>
+      <div class="col-md-6 border-start">
+            <h2>Eine Überschrift</h2>
+            <p>Und hier noch ein bisschen Fließtext zur Beschreibung</p>
+      </div>
+    </div>
+
+    <!-- Text links, Bild rechts  -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <h2>Eine Überschrift</h2>
+        <p>Und hier noch ein bisschen Fließtext zur Beschreibung</p>
+      </div>
+      <div class="col-md-6 border-start">
+        <img src="./images/Bild2.png" class="img-fluid rounded" alt="Bild 2">
+      </div>
+    </div>
+
+    <!-- Bild links, Text rechts -->
+    <div class="row align-items-center mb-5">
+        <div class="col-md-6">
+            <img src="images/Bild3.png" class="img-fluid rounded" alt="Bild 1">
+        </div> 
+        <div class="col-md-6 border-start ps-4">
+            <h2>Eine Überschrift</h2>
+            <p>Und hier noch ein bisschen Fließtext zur Beschreibung</p>
+        </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Special Section -->
+<section id="special" class="py-5">
+    <h1>Spezialfakten</h1>
+... hier habe ich euch noch etwas besonderes in Tabellenform zu sagen
+
+
+<h2>Tabelle</h2>
+
+<!-- Tabelle -->
+<table>
+  <tr>
+    <td>Name</td>
+    <td>Name</td>
+  </tr>
+  <tr>
+    <td>Reihe</td>
+    <td>Reihe</td>
+  </tr>
+  <tr>
+    <td>Reihe</td>
+    <td>Reihe</td>
+  </tr>
+  <tr>
+    <td>Reihe</td>
+    <td>Reihe</td>
+  </tr>
+  <tr>
+    <td>Reihe</td>
+    <td>Reihe</td>
+  </tr>
+  <tr>
+    <td>Reihe</td>
+    <td>Reihe</td>
+  </tr>
+</table>
+
+<h3>Gallerie</h3>
+
+<!-- Galerie -->
+<div class="container">
+  <div class="row">
+    <div class="col-2 col-md-4 col-lg-2">
+      <img src="images/Bild-1.png" class="img-fluid rounded" alt="Bild 1">
+    </div>
+    <div class="col-2 col-md-4 col-lg-2">
+      <img src="images/Bild-2.png" class="img-fluid rounded" alt="Bild 2">
+    </div>
+    <div class="col-2 col-md-4 col-lg-2">
+      <img src="images/Bild-3.png" class="img-fluid rounded" alt="Bild 3">
+    </div>
+    <div class="col-2 col-md-4 col-lg-2">
+      <img src="images/Bild-4.png" class="img-fluid rounded" alt="Bild 4">
+    </div>
+    <div class="col-2 col-md-4 col-lg-2">
+      <img src="images/Bild-5.png" class="img-fluid rounded" alt="Bild 5">
+    </div>
+    <div class="col-2 col-md-4 col-lg-2">
+      <img src="images/Bild-6.png" class="img-fluid rounded" alt="Bild 5">
+    </div>
+  </div>
+</div>
+
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <div class="container">
+        <h2>Kontakt</h2>
+        <p>Schick mir eine Nachricht oder ein Hallo! Vielleicht werde ich hier sogar noch einen Messenger einbinden.</p>
+        <a href="mailto:info@example.com" class="btn btn-success btn-custom">Email senden 📧</a>
+    </div>
+</section>
+
+</body>
+</html>

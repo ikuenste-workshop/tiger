@@ -1,0 +1,87 @@
+/* weitere Schriften - Beispiele 
+ - 'Comic Neue'
+ - 'Impact'
+ - 'Tahoma'
+ - 'Bradley Hand'
+ - 'Chalkboard'
+ - 'Marker Felt'
+*/
+
+body {
+    font-family: 'Bradley Hand', cursive;
+}
+/* Abschnitte */
+section {
+    padding: 100px 20px;
+    text-align: center;
+    color: #000;
+}
+#home {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+#about {
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+}
+
+#special {
+    background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+#contact {
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+}
+
+h1, h2 {
+    margin-top: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.welcome-image {
+    width: 900px;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.btn-custom {
+    font-size: 1.5rem;
+    padding: 0.8rem 2rem;
+    border-radius: 12px;
+    margin: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* Navbar bunt */
+.navbar {
+    background-color: #ffeb3b !important;
+}
+.navbar-brand, .nav-link {
+    font-weight: bold;
+    color: #ff4081 !important;
+}
+.nav-link:hover {
+    color: #3f51b5 !important;
+}
+
+body {
+    padding-top: 50px; 
+}
+
+/* Tabelle */
+    table {
+      width: 60%;
+      border-collapse: collapse;
+      margin: 20px auto;
+      background: linear-gradient(135deg, #d4f7dc, #b9f2c1);
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #aaa;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background-color: #87cefa;
+      color: white;
+    }
+
+
